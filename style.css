@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(1100px,89%);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#18234b;background:#fff}
+header,footer,nav,.brand{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header,footer{padding:22px 0;border-bottom:1px solid #dce3ec;font-size:15px}
+a{color:#183aac;text-underline-offset:4px;font-weight:600}
+a:hover{color:#006c63}
+.brand{font-size:20px;letter-spacing:-.6px;gap:7px;color:inherit;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.24fr 1fr;align-items:center;gap:7%;padding:76px 0}
+small{color:#00695f;font-size:13px;text-transform:uppercase;font-weight:700;letter-spacing:1.4px}
+h1{font-size:clamp(52px,7.4vw,94px);letter-spacing:-.065em;line-height:1;margin:22px 0}
+em{font-family:Georgia,serif;color:#233ab0;font-weight:400;letter-spacing:-.06em}
+p{color:#465371;margin:10px 0 20px;max-width:68ch}
+.hero p,article>p:first-of-type{font-size:20px}
+.button{display:inline-block;padding:12px 22px;background:#203aa9;color:white;border-radius:12px;text-decoration:none;margin-top:10px}
+.button:hover{background:#00695f;color:white}
+.paper{display:grid;place-items:center;aspect-ratio:1.08;border-radius:34px;background:radial-gradient(#adc9d7 1px,transparent 1.4px) 0 0/18px 18px,linear-gradient(140deg,#e0faf3,#eef0ff);position:relative}
+.paper img{width:52%;height:auto;border-radius:23%;box-shadow:0 20px 42px #102f7126;transform:rotate(-7deg)}
+#features{border-top:1px solid #dce3ec;padding:40px 0 25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+h2{font-size:26px;line-height:1.2;letter-spacing:-.04em;margin:19px 0 10px}
+aside{background:#eff8f7;padding:clamp(20px,4vw,44px);border-radius:22px;margin:16px 0 48px}
+article{max-width:730px;margin:64px auto;overflow-wrap:anywhere}
+article h1{font-size:clamp(42px,7vw,72px)}
+article h2{margin-top:36px}
+article aside{margin:40px 0}
+aside h2{margin-top:10px}
+footer{border-top:1px solid #dce3ec;border-bottom:none}
+@media(max-width:740px){header{flex-wrap:wrap;gap:8px}nav{font-size:14px}.hero,.grid{grid-template-columns:1fr;gap:0}.hero{padding:36px 0}.paper{margin-top:36px;aspect-ratio:auto;height:210px}.paper img{width:140px}.hero p{font-size:18px}article{margin:38px auto}small{letter-spacing:.8px;font-size:12px}}
